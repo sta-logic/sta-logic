@@ -8,7 +8,7 @@
 <table>
   <tr>
     <td align="center" width="33%" valign="top">
-      <a href="https://sta-logic.github.io">
+      <a href="https://stalogic.net/" target="_blank">
         <img src="https://sta-logic.github.io/aista-future.webp" alt="AISTA Future" width="100%" />
       </a>
       <br />
@@ -17,7 +17,7 @@
       <sub>Digital Art Works & Creative Universe</sub>
     </td>
     <td align="center" width="33%" valign="top">
-      <a href="https://github.com/sta-logic">
+      <a href="https://github.com/sta-logic/AISTACKEDIT">
         <img src="https://sta-logic.github.io/aistackedit.webp" alt="AISTACKEDIT" width="100%" />
       </a>
       <br />
@@ -26,7 +26,7 @@
       <sub>Markdown / HTML / WYSIWYG editor with virtual file system, tabs, version history, and AI trace cleaner</sub>
     </td>
     <td align="center" width="33%" valign="top">
-      <a href="https://github.com/sta-logic">
+      <a href="https://github.com/sta-logic/AISTACKEDIT">
         <img src="https://sta-logic.github.io/aista-css-scratchpad.webp" alt="AISTA CSS Scratchpad" width="100%" />
       </a>
       <br />
@@ -37,7 +37,7 @@
   </tr>
   <tr>
     <td align="center" width="33%" valign="top">
-      <a href="https://github.com/sta-logic">
+      <a href="https://github.com/sta-logic/AISTA-Text-Toolkit">
         <img src="https://sta-logic.github.io/aista-text-toolkit.webp" alt="AISTA Text Toolkit" width="100%" />
       </a>
       <br />
@@ -46,7 +46,7 @@
       <sub>30 offline text utilities packed into a single 115 KB HTML file</sub>
     </td>
     <td align="center" width="33%" valign="top">
-      <a href="https://github.com/sta-logic">
+      <a href="https://github.com/sta-logic/AISTA-Welcome-Page">
         <img src="https://sta-logic.github.io/aista-welcome-page.webp" alt="AISTA Welcome Page" width="100%" />
       </a>
       <br />
